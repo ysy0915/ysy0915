@@ -2,7 +2,8 @@
 
 **Shandong University M.S. (2015) · 11 Years of Experience · ex-Ant Group**
 
-11 years of software engineering, ex-Ant Group. As a technical expert, I rebuilt **Apache Hive Metastore** and applied it to Ant Group's unified metadata center — a core piece of big-data infrastructure serving production workloads at Ant scale.
+- As a technical expert, I rebuilt **Apache Hive Metastore** and applied it to Ant Group's unified metadata center — a core piece of big-data infrastructure serving production workloads at Ant scale.
+- Contributor to Ant Group's first-generation data platform — codenamed **"五代架构" (Wudai Architecture)**, meaning "five-generation architecture" — with systematic involvement across the platform.
 
 Now focused on LLM engineering, distributed systems, and building production-grade AI products.
 
